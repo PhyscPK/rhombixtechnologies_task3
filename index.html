@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>📚 My Cool Library</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap">
+      <h1>📚 My Cool Library</h1>
+      <p>Manage your books with style ✨</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="card">
+      <div class="card-head">
+        <h2>➕ Add a Book</h2>
+      </div>
+      <form id="bookForm" class="form grid-3">
+        <input type="text" id="title" placeholder="Book Title" required />
+        <input type="text" id="author" placeholder="Author" required />
+        <input type="text" id="category" placeholder="Category" />
+        <input type="url" id="cover" placeholder="Cover Image URL (optional)" class="col-3" />
+        <button type="submit" class="btn">Add Book</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>🔎 Search Your Library</h2>
+      </div>
+      <input id="searchInput" class="input" placeholder="Search by title, author, or category..." />
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>🌐 Add from the Web</h2>
+      </div>
+      <div class="web-search">
+        <input id="webSearchInput" class="input" placeholder="e.g., Atomic Habits, Tolkien, Data Structures..." />
+        <button id="webSearchBtn" class="btn">Search</button>
+      </div>
+      <div id="webResults" class="grid-cards"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>📚 Your Books</h2></div>
+      <div id="bookGrid" class="grid-cards"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>🕓 Borrowing History</h2>
+        <div class="actions">
+          <button id="clearHistoryBtn" class="btn danger">🗑️ Clear History</button>
+        </div>
+      </div>
+      <ul id="historyList" class="timeline"></ul>
+    </section>
+  </main>
+
+  <div id="editModal" class="modal">
+    <div class="modal-body card">
+      <div class="card-head">
+        <h2>✏️ Edit Book</h2>
+      </div>
+      <form id="editForm" class="form">
+        <input type="text" id="editTitle" placeholder="Book Title" required />
+        <input type="text" id="editAuthor" placeholder="Author" required />
+        <input type="text" id="editCategory" placeholder="Category" />
+        <input type="url" id="editCover" placeholder="Cover Image URL" />
+        <div class="modal-actions">
+          <button type="submit" class="btn">Save</button>
+          <button type="button" id="closeModal" class="btn ghost">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>💡 Built with HTML, CSS & JS — Internship Project</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
